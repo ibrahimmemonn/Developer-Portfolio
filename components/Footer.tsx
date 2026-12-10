@@ -2,6 +2,7 @@
 import React, { useEffect } from "react";
 import { Social_Icons } from "@/constant";
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 
 const Footer: React.FC<{}> = () => {
@@ -31,7 +32,7 @@ const Footer: React.FC<{}> = () => {
               className="z-[1]"
             >
               <Image
-                src={social.image}
+                src={asset(social.image)}
                 height={30}
                 width={30}
                 alt={social.alt}
@@ -44,6 +45,21 @@ const Footer: React.FC<{}> = () => {
       </div>
       <p className="text-gray-300 text-center text-sm">
         Created with ❤️ using Next.js
+      </p>
+      <p className="text-gray-400 text-center text-sm mt-2">
+        This is a live demo of my Developer Portfolio template.{" "}
+        <a href="https://ibii.dev" className="text-white underline-offset-4 hover:underline">
+          See my main site at ibii.dev
+        </a>
+        {" · "}
+        <a
+          href="https://github.com/ibrahimmemonn/Developer-Portfolio"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-white underline-offset-4 hover:underline"
+        >
+          Source on GitHub
+        </a>
       </p>
     </div>
   );

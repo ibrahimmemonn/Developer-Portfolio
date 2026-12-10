@@ -9,31 +9,34 @@ import Navbar from "@/components/Navbar";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ibiimemon.com/"),
-  title: "Ibrahim Memon - SWE | IXD | UX - Developer Portfolio",
+  metadataBase: new URL("https://ibii.dev"),
+  // Framed as the template's live demo, not a second "Ibrahim Memon"
+  // portfolio, so it doesn't compete with ibii.dev's home page for the name.
+  title: "Developer Portfolio: Next.js portfolio template by Ibrahim Memon",
   description:
-    "Developer Portfolio of Frontend & Mobile App Developer from Pakistan with 3+ years of expertise. Senior Software Engineer. Specializing mobile apps, UX, and JavaScript technologies.",
+    "Live demo of Developer Portfolio, an open-source portfolio template for developers. Built with Next.js, TypeScript and Tailwind CSS, with a Three.js starfield background, by Ibrahim Memon.",
   keywords: [
-    "Developer",
-    "Portfolio",
-    "Developer Portflio",
+    "developer portfolio template",
+    "portfolio template",
+    "Next.js portfolio template",
+    "Tailwind CSS portfolio",
+    "Three.js portfolio",
+    "open source portfolio",
     "Ibrahim Memon",
-    "Ibrahim",
-    "IbiiMemon",
-    "IbrahimMemon",
-    "Ibrahim_Memon",
-    "Next.js",
-    "ReactNative",
-    "Android",
   ],
+  authors: [{ name: "Ibrahim Memon", url: "https://ibii.dev" }],
   openGraph: {
-    title: "Ibrahim Memon - SWE | IXD | UX",
+    type: "website",
+    url: "/developer-portfolio",
+    siteName: "ibii.dev",
+    title: "Developer Portfolio: Next.js portfolio template",
     description:
-      "Frontend & Mobile App Developer from Pakistan with 3+ years of expertise. Senior Software Engineer. Specializing mobile apps, UX, and JavaScript technologies.",
-    images: "/OpenGraph.jpg",
+      "Live demo of an open-source portfolio template for developers, built with Next.js, TypeScript and Tailwind CSS.",
+    // Metadata URLs don't get basePath, so the prefix is written out.
+    images: "/developer-portfolio/OpenGraph.jpg",
   },
   alternates: {
-    canonical: "https://ibiimemon.com/",
+    canonical: "/developer-portfolio",
   },
 };
 export default function RootLayout({
@@ -52,7 +55,7 @@ export default function RootLayout({
               "@type": "Person",
               name: "Ibrahim Memon",
               jobTitle: "Software Engineer",
-              url: "https://ibiimemon.com",
+              url: "https://ibii.dev",
               sameAs: [
                 "https://www.linkedin.com/in/ibrahimmemonn/",
                 "https://github.com/ibrahimmemonn",

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import React from "react";
 
 const Experience: React.FC<{}> = () => {
@@ -14,7 +15,7 @@ const Experience: React.FC<{}> = () => {
         <div className="md:flex md:flex-row md:justify-between pt-5">
           <div className="flex items-center gap-3">
             <Image
-              src={"/WebHR.svg"}
+              src={asset("/WebHR.svg")}
               height={30}
               width={30}
               alt={"Ibrahim Memon - UX Experience"}

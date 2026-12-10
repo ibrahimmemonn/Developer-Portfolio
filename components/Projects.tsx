@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import React from "react";
 
@@ -21,7 +22,7 @@ const Projects: React.FC<{}> = () => {
           >
             <div className="flex-row flex mb-5">
               <Image
-                src="/FirstProject.png"
+                src={asset("/FirstProject.png")}
                 height={150}
                 width={150}
                 alt="Ibrahim Memon - UX Design Project"
@@ -43,7 +44,7 @@ const Projects: React.FC<{}> = () => {
           >
             <div className="flex-row flex mb-5">
               <Image
-                src="/SecondProject.png"
+                src={asset("/SecondProject.png")}
                 height={150}
                 width={150}
                 alt="Ibrahim Memon - UX Design Project"
@@ -68,7 +69,7 @@ const Projects: React.FC<{}> = () => {
           >
             <div className="flex-row flex mb-5">
               <Image
-                src="/ThirdProject.png"
+                src={asset("/ThirdProject.png")}
                 height={150}
                 width={150}
                 alt="Ibrahim Memon - UX Design Project"
@@ -91,7 +92,7 @@ const Projects: React.FC<{}> = () => {
           >
             <div className="flex-row flex mb-5">
               <Image
-                src="/FourProject.png"
+                src={asset("/FourProject.png")}
                 height={150}
                 width={150}
                 alt="Ibrahim Memon - UX Design Project"

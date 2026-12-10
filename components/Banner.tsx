@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 
 const Banner: React.FC<{}> = () => {
   return (
@@ -10,7 +11,7 @@ const Banner: React.FC<{}> = () => {
         <div className="justify-center flex ">
           <Image
             priority
-            src="/Me.png"
+            src={asset("/Me.png")}
             height={250}
             width={250}
             alt="Ibrahim Memon"
@@ -28,7 +29,7 @@ const Banner: React.FC<{}> = () => {
             </span>
           </p>
           <Image
-            src="/popcorn.gif"
+            src={asset("/popcorn.gif")}
             height={50}
             width={50}
             alt="Ibrahim Memon"
